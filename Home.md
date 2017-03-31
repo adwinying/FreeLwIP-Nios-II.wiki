@@ -4,10 +4,10 @@
 
 1. Setting Up Each Project
 * Pre-requisites/Setting up Quartus 13.1
-* uIP
-* TINET
+* atk2-uIP
+* atk2-TINET
 * lwIP (no OS)
-* lwIP (+FreeRTOS)
+* FreeRTOS-lwIP
 
 2. Editing in Qsys
 
