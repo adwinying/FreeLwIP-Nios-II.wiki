@@ -15,9 +15,8 @@
 3. [Testing TCP/IP Stack](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/Testing/)
     * Pre-requisites (Packet structure)
     * Generating packets
+    * Editing packets
     * Sending packets
-    * ARP testing
-    * ICMP (PING) testing
 
 4. [Troubleshooting/Known Issues/Workarounds (FAQ)](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/FAQ/)
     * Filesystem import error in NIOS II SBT
