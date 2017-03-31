@@ -1,5 +1,3 @@
 **Related Project Links**
-
-[atk-uip](https://github.com/ertlnagoya/atk2-uip)
-
-[atk-tinet](https://github.com/ertlnagoya/atk2-tinet)
+<br> [atk-uip](https://github.com/ertlnagoya/atk2-uip)
+<br> [atk-tinet](https://github.com/ertlnagoya/atk2-tinet)
