@@ -2,26 +2,24 @@
 
 ## Table of Contents
 
-1. Setting Up Each Project
+1. [Setting Up Each Project](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/Setting-Up/)
     * Pre-requisites/Setting up Quartus 13.1
     * atk2-uIP
     * atk2-TINET
     * lwIP (no OS)
     * FreeRTOS-lwIP
 
-2. Editing in Qsys
+2. [Configuring Hardware using Qsys](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/Configuring-Hardware/)
 
-3. Testing TCP/IP Stack
+3. [Testing TCP/IP Stack](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/Testing/)
     * Pre-requisites (Packet structure)
     * Generating packets for testing
     * Tools for testing
     * ARP testing
     * ICMP (ARP) testing
 
-4. Troubleshooting
+4. [Troubleshooting/Known Issues/Workarounds (FAQ)](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/FAQ/)
     * Filesystem import error in NIOS II SBT
     * TSE_MAC_BASE undefined
     * Make error (Rebuilding BSP)
-
-5. Known Issues/Workarounds
     * Unable to set MAC address in uIP
