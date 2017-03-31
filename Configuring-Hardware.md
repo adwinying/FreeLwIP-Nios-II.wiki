@@ -2,7 +2,7 @@
 
 If, for whatever reason that you need to make changes to the hardware configuration of the FPGA, modification of the SOPC file is done through a program called Qsys.
 
-## How to launch Qsys
+## How to edit SOPC file
 1. Locate the `*.qpf` file in `/[project folder]/FPGA/` and open the file
 2. Once Quartus is launched, click on the Qsys button (circled red below)
 <br> ![Qsys](http://i.imgur.com/cl8B1Vb.png)
