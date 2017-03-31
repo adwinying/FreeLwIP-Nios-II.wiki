@@ -3,7 +3,8 @@
 ## Table of Contents
 
 1. [Setting Up Each Project](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/Setting-Up/)
-    * Pre-requisites/Setting up Quartus 13.1
+    * Pre-requisites
+    * Setting up hardware (Quartus 13.1)
     * atk2-uIP
     * atk2-TINET
     * lwIP (no OS)
