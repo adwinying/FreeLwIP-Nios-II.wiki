@@ -23,3 +23,4 @@
     * TSE_MAC_BASE undefined
     * Make error (Rebuilding BSP)
     * Unable to set MAC address in uIP
+    * Adding Shadow Registers
