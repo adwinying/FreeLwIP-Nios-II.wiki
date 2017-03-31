@@ -2,10 +2,11 @@
 
 ## Index
 <!-- Please update Index when adding new issues -->
-* [File System import error in NIOS II SBT](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/_new#file-system-import-error-in-nios-ii-sbt)
-* [TSE_MAC_BASE undefined](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/_new#tse_mac_base-undefined)
-* [Make error (Rebuilding BSP)](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/_new#make-error-rebuilding-bsp)
-* [Unable to set MAC address in uIP](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/_new#unable-to-set-mac-address-in-uip)
+* [File System import error in NIOS II SBT](file-system-import-error-in-nios-ii-sbt)
+* [TSE_MAC_BASE undefined](#tse_mac_base-undefined)
+* [Make error (Rebuilding BSP)](#make-error-rebuilding-bsp)
+* [Unable to set MAC address in uIP](#unable-to-set-mac-address-in-uip)
+* [Shadow Registers](#shadow-registers)
 
 ## File System import error in NIOS II SBT
 
@@ -59,3 +60,16 @@ Unknown as of time of publishing. `FreeLwIP-NIOS-II` seems to have the same prob
 
 ### Workaround
 Locate the device's original MAC address. In the case of DE2-115, the default MAC address is `01:60:6E:11:02:0F` (ie. DE2-115 FPGA responds to this MAC address)
+
+
+## Shadow Registers
+
+### Symptom
+Error has occurred when attempted to create Application + BSP in NIOS II SBT. In the **Console** log it states that **At least one shadow register is required to be enabled**.
+
+### Problem
+Shadow registers need to be added into SOPC file.
+
+### Solution
+Refer to [this instruction](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/Configuring-Hardware). Go to Qsys 
+and right click the `cpu` **> Edit > Advanced > Features** tab and set **Number of shadow register sets** to `1`. Save, generate and start compilation.
