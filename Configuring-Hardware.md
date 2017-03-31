@@ -20,4 +20,4 @@ If, for whatever reason that you need to make changes to the hardware configurat
 <br> ![QuartusGenerate](http://i.imgur.com/zeY9YXY.png)
 12. Wait for about 10 minutes. The compilation is complete when the following message could be similarly seen in the logs:
 <br> `Info (293000): Quartus II Full Compilation was successful. 0 errors, 496 warnings`
-13. Done.
+13. Done. Proceed to [rebuilding the BSP](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/FAQ#make-error-rebuilding-bsp)
