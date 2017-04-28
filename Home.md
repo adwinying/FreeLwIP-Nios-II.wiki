@@ -24,3 +24,4 @@
     * Make error (Rebuilding BSP)
     * Unable to set MAC address in uIP
     * Adding Shadow Registers
+    * Switching between GMII/MII mode and RGMII mode
