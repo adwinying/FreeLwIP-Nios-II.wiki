@@ -87,4 +87,5 @@ RGMII mode is enabled in Qsys under the TSE properties.
 
 ### Solution
 Refer to [this support article](http://www.altera.com/support/kdb/solutions/rd11122009_293.html). 
-Changing the TSE mode back to GMII/MII might work as well [untested]
+
+[Untested] Changing the TSE mode back to GMII/MII might work as well.
