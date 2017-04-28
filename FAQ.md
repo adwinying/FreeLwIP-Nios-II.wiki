@@ -7,7 +7,7 @@
 * [Make error (Rebuilding BSP)](#make-error-rebuilding-bsp)
 * [Unable to set MAC address in uIP](#unable-to-set-mac-address-in-uip)
 * [Shadow Registers](#shadow-registers)
-* [Switching Between GMII/MII mode and RGMII mode]()
+* [Switching Between GMII/MII mode and RGMII mode](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/FAQ#switching-between-gmiimii-mode-and-rgmii-mode)
 
 ## File System import error in NIOS II SBT
 
