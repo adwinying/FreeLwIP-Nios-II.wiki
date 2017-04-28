@@ -7,6 +7,7 @@
 * [Make error (Rebuilding BSP)](#make-error-rebuilding-bsp)
 * [Unable to set MAC address in uIP](#unable-to-set-mac-address-in-uip)
 * [Shadow Registers](#shadow-registers)
+* [Switching Between GMII/MII mode and RGMII mode]()
 
 ## File System import error in NIOS II SBT
 
@@ -73,3 +74,17 @@ Shadow registers need to be added into SOPC file.
 ### Solution
 Refer to [this instruction](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/Configuring-Hardware). Go to Qsys 
 and right click the `cpu` **> Edit > Advanced > Features** tab and set **Number of shadow register sets** to `1`. Save, generate and start compilation.
+
+
+
+## Switching Between GMII/MII mode and RGMII mode
+
+### Symptom
+lwIP runs and can receive packets and packets are claimed to be "sent" by the console / TX LED lights up but no response packet is visible to the computer.
+
+### Problem
+RGMII mode is enabled in Qsys under the TSE properties.
+
+### Solution
+Refer to [this support article](http://www.altera.com/support/kdb/solutions/rd11122009_293.html). 
+Changing the TSE mode back to GMII/MII might work as well [untested]
